@@ -1,0 +1,78 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+.Python
+build/
+dist/
+*.egg-info/
+.eggs/
+*.whl
+pip-wheel-metadata/
+
+# Virtual environments
+.venv/
+venv/
+.env/
+.uv/
+.uv-cache/
+
+# UV lock/cache
+uv.lock
+.uv-cache/
+
+# Pytest / coverage
+.coverage*
+htmlcov/
+.pytest_cache/
+
+# Mypy / Ruff
+.mypy_cache/
+.ruff_cache/
+
+# IDE/editor
+.vscode/
+.idea/
+*.iml
+*.swp
+*.swo
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Docker
+*.pid
+*.seed
+*.pid.lock
+
+# TaskIQ / message broker artifacts
+# (add paths if you persist broker data locally)
+
+# Local env files
+.env.local
+.env.*
+
+# Node / frontend (if any)
+node_modules/
+
+# alembic cache
+alembic.ini
+
+# Terraform / cloud (none expected)
+.terraform/
+
+# Misc
+*.sqlite3
+*.db
+
+# Ignore local compose overrides
+**/docker-compose.override.yml
